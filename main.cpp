@@ -1,5 +1,5 @@
 //bruh moment 
-
+//meow:3c
 
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
@@ -29,7 +29,6 @@ float simSpeed = 1.0f;
 std::string selectedBodyName = "";
 float labelTimer = 0.0f;
 const float LABEL_DURATION = 3.0f; // seconds to show label
-
 const char* vertSrc = R"(
 #version 330 core
 layout(location=0) in vec3 aPos;
